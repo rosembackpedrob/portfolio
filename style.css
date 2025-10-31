@@ -24,6 +24,11 @@ h1 {
     margin-bottom: 1em;
 }
 
+.h1-off
+{
+    visibility: hidden;
+}
+
 p {
     margin: 1.5em 0;
 }
